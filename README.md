@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Atik Hossain
 
-<!--
-**atik-builds/atik-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+From Bangladesh — tracking and learning open-source AI.
 
-Here are some ideas to get you started:
+## What I follow
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Claude / Anthropic** — Claude Code, Agent Skills, Cookbooks
+- **ChatGPT / OpenAI** — Codex and open-source releases
+- **Google** — Antigravity SDK and Gemini CLI
+- **NVIDIA** — Nemotron and open AI tools
+- **AI Automation** — n8n, Dify, Ollama, MCP servers
+
+## Currently learning
+
+- AI agents and agentic coding workflows
+- Claude Code Skills and MCP
+- AI automation setups
+
+## Open-source projects I watch
+
+- anthropics/claude-code
+- anthropics/skills
+- openai/codex
+- google-gemini/gemini-cli
+- n8n-io/n8n
+- ollama/ollama
